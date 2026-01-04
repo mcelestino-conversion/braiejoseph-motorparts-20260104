@@ -1,0 +1,30 @@
+{
+  "canon_version": "1.0",
+  "description": "a lazada-like motorcycle parts and hardware e-commerce store with search, cart, checkout, authentication, and admin features.",
+  "features": [
+    "admin_panel",
+    "authentication",
+    "payment_integration",
+    "product_search",
+    "responsive_ui",
+    "shopping_cart"
+  ],
+  "pages": [
+    "account",
+    "cart",
+    "categories",
+    "checkout",
+    "home",
+    "product details",
+    "products"
+  ],
+  "project": {
+    "framework": "nextjs",
+    "language": "typescript",
+    "name": "motorparts",
+    "type": "web_app"
+  },
+  "styling": {
+    "framework": "tailwind"
+  }
+}
